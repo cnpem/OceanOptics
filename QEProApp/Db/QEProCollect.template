@@ -100,3 +100,14 @@ record(mbbi, "$(PREFIX):CORRECTION_RBV") {
     field(SCAN, "I/O Intr")
     field(INP,  "@asyn($(PORT),$(ADDR),$(TIMEOUT))QEPRO_CORRECTION")
 }
+
+record(bi, "$(PREFIX):ACQUISITON_AVERAGE") {
+    field(DTYP, "asynInt32")
+    field(DESC, "Toggle average for multiple/continuous")
+    field(VAL, "0")
+    field(ZNAM, "Disabled")
+    field(ZSV, "0")
+    field(ONAM, "Enabled")
+    field(OSV, "1")
+    field(INP, "@asyn($(PORT),$(ADDR),$(TIMEOUT))QEPRO_ACQUISITION_AVERAGE")
+}
